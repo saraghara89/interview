@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self Check-Out</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="kiosk-card reservation-card">
+      <div class="top-bar"><a href="index.html" class="back-btn">← Back</a></div>
+      <div class="reservation-header">
+        <p class="eyebrow">Self-Service Checkout</p>
+        <h1>Please insert your card</h1>
+        <p class="subtitle">Enter your reservation code and confirm that all room cards were returned to the kiosk.</p>
+      </div>
+
+      <div class="insert-card-icon">▭</div>
+
+      <form id="checkoutForm" class="reservation-form compact-form">
+        <div class="input-group"><label for="checkoutCode">Reservation Code</label><input id="checkoutCode" type="text" placeholder="Example: HT123" /></div>
+        <div class="input-group"><label for="returnedCards">Returned Cards</label><input id="returnedCards" type="number" min="1" placeholder="Example: 2" /></div>
+        <button type="submit" class="primary-btn button-full">OK</button>
+        <div id="message" role="alert"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

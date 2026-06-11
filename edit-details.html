@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Guest Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="kiosk-card reservation-card">
+      <div class="top-bar"><a href="summary.html" class="back-btn">← Back</a></div>
+      <div class="reservation-header">
+        <p class="eyebrow">Identity Verification</p>
+        <h1>Edit Details</h1>
+        <p class="subtitle">Update guest information before completing smart check-in.</p>
+      </div>
+
+      <form id="editForm" class="reservation-form compact-form">
+        <div class="input-group"><label for="guestNameInput">Full Name</label><input id="guestNameInput" type="text" /></div>
+        <div class="input-group"><label for="phoneInput">Phone Number</label><input id="phoneInput" type="tel" /></div>
+        <div class="input-group"><label for="idInput">ID Number</label><input id="idInput" type="text" /></div>
+        <div class="input-group"><label for="emailInput">Email</label><input id="emailInput" type="email" /></div>
+        <button type="submit" class="primary-btn button-full">Save Details</button>
+        <div id="message" role="alert"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

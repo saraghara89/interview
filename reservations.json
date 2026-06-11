@@ -1,0 +1,42 @@
+[
+  {
+    "code": "HT123",
+    "guestName": "Sara Ghara",
+    "lastName": "GHARA",
+    "email": "sara@email.com",
+    "phone": "+972501234567",
+    "idNumber": "123456789",
+    "dates": "June 10 - June 12",
+    "checkIn": "June 10, 13:00",
+    "checkOut": "June 12, 11:00",
+    "room": "Deluxe Suite",
+    "roomNumber": "705",
+    "floor": "7th Floor",
+    "guests": "2 Adults",
+    "view": "Sea View",
+    "payment": "Paid",
+    "balance": 0,
+    "cards": 2,
+    "status": "Confirmed"
+  },
+  {
+    "code": "HT456",
+    "guestName": "Monaya Zabarqa",
+    "lastName": "ZABARQA",
+    "email": "monaya@email.com",
+    "phone": "+972509876543",
+    "idNumber": "987654321",
+    "dates": "July 03 - July 06",
+    "checkIn": "July 03, 13:00",
+    "checkOut": "July 06, 11:00",
+    "room": "Executive Room",
+    "roomNumber": "412",
+    "floor": "4th Floor",
+    "guests": "1 Adult",
+    "view": "City View",
+    "payment": "Pending",
+    "balance": 180,
+    "cards": 1,
+    "status": "Confirmed"
+  }
+]

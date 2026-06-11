@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="kiosk-card reservation-card">
+      <div class="top-bar"><a href="summary.html" class="back-btn">← Back</a></div>
+      <div class="reservation-header">
+        <p class="eyebrow">Secure Payment</p>
+        <h1>Payment</h1>
+        <p class="subtitle">Complete the outstanding balance to continue check-in.</p>
+      </div>
+
+      <div class="balance-box">
+        <span>Amount to Pay</span>
+        <strong id="amountDue">$0</strong>
+      </div>
+
+      <form id="paymentForm" class="reservation-form compact-form">
+        <div class="input-group"><label for="cardNumber">Card Number</label><input id="cardNumber" type="text" maxlength="19" placeholder="1234 5678 9012 3456" /></div>
+        <div class="two-columns">
+          <div class="input-group"><label for="cvv">CVV</label><input id="cvv" type="password" maxlength="4" placeholder="123" /></div>
+          <div class="input-group"><label for="expiry">Expiry</label><input id="expiry" type="text" maxlength="5" placeholder="MM/YY" /></div>
+        </div>
+        <div class="input-group"><label for="cardName">Cardholder Name</label><input id="cardName" type="text" placeholder="Full name" /></div>
+        <button type="submit" class="primary-btn button-full">Confirm Payment</button>
+        <div id="message" role="alert"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
